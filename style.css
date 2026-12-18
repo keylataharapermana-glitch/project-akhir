@@ -1,0 +1,63 @@
+
+body {
+    background-color: #f5ebdd;
+    color: #493329;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #9b6848;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.about, .certificate {
+    background-color: #fffaf3;
+    margin: 25px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #a65e3f;
+    text-align: center;
+}
+
+.about {
+    text-align: center;
+}
+
+.about img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.data {
+    text-align: left;
+    margin-left: 20px;
+}
+
+.certificate {
+    text-align: center;
+}
+
+.foto img {
+    width: 200px;
+    margin: 10px;
+    border: 2px solid #c49a75;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #9b6848;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
